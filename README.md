@@ -1,4 +1,4 @@
-# my-ai-twin
+# my-digital-ai-twin
 
 A personal digital twin that chats with visitors about Pankaj Pareek’s career, background, skills, and experience. It is a Gradio app backed by the OpenAI API. Career context comes from a written summary and a LinkedIn PDF. When a visitor wants to get in touch, or asks something the twin cannot answer, the app records it and sends a Pushover notification.
 
