@@ -1,0 +1,56 @@
+PROFESSIONAL SUMMARY OF PANKAJ PAREEK
+====================================
+
+CURRENT ROLE & EXPERIENCE OVERVIEW
+- Current Title: Data Engineer II - AI & Data (L35) / Data & AI Engineer at Deloitte USI (Gurugram, India), since September 2024.
+- Overall Experience: Approximately 7 years in software engineering, backend development, and data engineering.
+- Core Strengths: Large-scale data systems, ETL pipelines, Python backend development, REST APIs, database/system design, and cloud platforms.
+
+WORK EXPERIENCE HISTORY
+1. Deloitte USI (Sept 2024 – Present) | Data & AI Engineer / Data Engineer II - AI & Data (L35)
+   - Builds large-scale, production-grade ETL pipelines and data systems using Databricks, PySpark, Azure Data Factory (ADF), Delta Lake/Tables, and PostgreSQL.
+   - Reduced compute and infrastructure usage by 30% by optimizing production systems.
+   - Reduced production incidents by 80% by implementing monitoring and resolution systems.
+   - Built 2 data systems end-to-end, contributed to existing systems, and supported stakeholder discussions/coordination when project leads were unavailable.
+
+2. Knocksense Media Services Pvt. Ltd. (Sept 2022 – Aug 2024) | Lead Backend Developer (Remote)
+   - Led a multidisciplinary team of 5+ developers across backend, frontend, and DevOps; managed client requirements and SDLC workflows.
+   - Designed, built, and maintained backend systems for the Knocksense app (event ticket booking, QR ticket verification, creator content feed, in-app memberships, ratings/reviews, CMS, vouchers, surveys).
+   - Handled integrations (payment gateways, Quintype CMS, MoEngage) and AWS infrastructure/CI/CD (EC2, RDS, CloudFront, Load Balancer, CloudWatch).
+   - Achieved major performance gains (e.g., cutting offers page load time from ~10s to <200ms, revamping explore/article load times to sub-200ms/300ms, and avoiding app backend crashes since May 2022).
+   - Tech stack: Python 3, Django, FastAPI, MySQL, AWS, Linux.
+
+3. SoftEdge InfoTech Pvt. Ltd. (Jan 2022 – Sept 2022) | Python Backend Developer (Remote)
+   - Debugged and developed backend systems for Knocksense, including a multi-city admin web app, Identity and Access Management (IAM), and user/vendor/content/event/voucher management.
+   - Tech stack: Python 3, Django, MySQL, GitHub.
+
+4. Wayzon Technology Services Pvt. Ltd. / StanceCode Technologies Pvt. Ltd. (Aug 2019 – Dec 2021) | Software Engineer (Remote)
+   - Debugged backend systems and worked on Python-based tools and data tasks, including converting network protocol traces (pcap/pcapng/pdml) to SVG sequence diagrams, retrieving cellular network baseband info (Infomap), and extracting/analyzing Call Detail Record (CDR) data.
+   - Tech stack: Python 3, Flask, MySQL, GitHub.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL, Spark, HTML, JavaScript
+- Data Engineering & AI: Databricks, PySpark, Delta Lake, Delta Live Tables, Unity Catalog, ETL Pipelines, Azure Data Factory (ADF); exploring/learning OpenAI API, RAG, Vector Databases, LangChain, MCP, AI Agents, Prompt Engineering, Embeddings
+- Frameworks & Backend: Django, FastAPI, Flask, REST APIs, System Design, Database Design, Linux
+- Databases: PostgreSQL, MySQL, SQLite, MongoDB
+- Cloud & DevOps: AWS, Azure, GCP, GitHub, BitBucket
+
+EDUCATION & CERTIFICATIONS
+- Scaler (2023): Specialised in Software Development & Problem Solving (DSA, Low-Level Design, High-Level Design)
+- Rajasthan Technical University (2019): Bachelor of Technology (82.3%)
+- Certifications & Courses:
+  - Claude Certified Associate Foundations (Oct 2026)
+  - Databricks Certified Data Engineer Associate (Sept 2025)
+  - Introduction to Agentic AI – Udemy (Aug 2025)
+  - Microsoft Certified: Azure Fundamentals (AZ-900) & Certified Associate Cloud Engineer (Dec 2024)
+  - Linux Commands & Shell Scripting – edX (Feb 2024)
+  - Additional Scaler & GreatLearning courses (Generative AI chatbots, Instagram System Design, JavaScript, Python apps with ChatGPT)
+  - CS50: Introduction to Computer Science – Harvard University (Jan 2021)
+
+CAREER INTERESTS & RECENT ACTIVITY
+- Actively exploring international/relocation opportunities, notably inquiring about roles at Deloitte Netherlands and saving backend engineering roles (such as at Databricks in Amsterdam).
+
+GENERAL INTERESTS & BROADER EXPLORATION
+- Continuous learning across emerging AI paradigms, agentic workflows, and modern cloud/data architectures.
+- System design, performance optimization, and building practical utilities/tools.
+- Note: Personal non-work hobbies (such as specific sports, reading, travel, or creative pursuits) are not explicitly detailed in your saved professional documents or emails.
